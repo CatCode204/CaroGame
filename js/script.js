@@ -24,8 +24,7 @@ function checkVertical(i,j) {
     for (l = j;l - 1 >= 0 && gameMap[i][l - 1] == gameMap[i][j];--l);
     let r;
     for (r = j + 1;r < COL_TOTAL_NUM && gameMap[i][r] == gameMap[i][j];++r);
-    console.log(l,r);
-    return r - l == 5;
+    return r - l >= 5;
 }
 
 function checkHorizontal(i,j) {
@@ -33,7 +32,7 @@ function checkHorizontal(i,j) {
     for (u = i;u - 1 >= 0 && gameMap[u-1][j] == gameMap[i][j];--u);
     let b;
     for (b = i + 1;b < ROW_TOTAL_NUM && gameMap[b][j] == gameMap[i][j];++b);
-    return b - u == 5;
+    return b - u >= 5;
 }
 
 function checkDiagonal_1(i,j) {
