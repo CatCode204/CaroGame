@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Chữ game caro nằm giữa trang web */
+.container h1 {
+    text-align: center;
+}
+
+/* table nằm giữa trang web */
+.container table {
+    margin: auto;
+}
+
+/* Thêm border cho thẻ table và td */
+.container table,
+.container td {
+    border: 1px solid grey;
+}
+
+/* Cho width/height của td là 25px */
+.container td {
+    width: 25px;
+    height: 25px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Thu gọn 2 đường border thành 1 đường */
+.container table {
+    border-collapse: collapse;
+}
+
+/* td có class x */
+.container td.x {
+    background-image: url('../image/x.png');
+}
+
+/* td có class o */
+.container td.o {
+    background-image: url('../image/o.png');
+}
+
+.container td.alert {
+    border: 2px solid orange;
+}
+
+.container td.o.current {
+    border: 2px solid blue;
+}
+
+.container td.x.current {
+    border: 2px solid red;
+}
